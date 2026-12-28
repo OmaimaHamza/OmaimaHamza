@@ -1,5 +1,5 @@
 
-# Hi, I'm Oumaima Hamza
+# Hi, I'm Oumaima
 
 ### Master's Student in Artificial Intelligence | Deep Learning & Generative AI
 
